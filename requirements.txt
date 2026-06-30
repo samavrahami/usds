@@ -1,0 +1,6 @@
+# Core stack — keep it minimal and defensible.
+duckdb>=1.0          # single-file columnar analytics store + comparison SQL
+pandas>=2.0          # ingest / light reshaping
+pyarrow>=14.0        # fast columnar IO for pandas <-> duckdb
+matplotlib>=3.7      # charts embedded in the HTML report
+requests>=2.31       # downloading CMS + new-system source files

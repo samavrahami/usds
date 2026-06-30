@@ -1,0 +1,107 @@
+[
+  {
+    "check": "bene_exact_id",
+    "level": "A.structural",
+    "count": 343485,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "bene_recovered_payload",
+    "level": "A.structural",
+    "count": 159,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "bene_missing_from_new",
+    "level": "A.structural",
+    "count": 0,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "bene_phantom_in_new",
+    "level": "A.structural",
+    "count": 0,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "bene_field_mismatch_records",
+    "level": "B.field",
+    "count": 502,
+    "dollar_impact": "",
+    "note": "matched beneficiaries with >=1 changed field; top: bene_birth_dt_raw, medreimb_op, benres_car"
+  },
+  {
+    "check": "claim_matched",
+    "level": "A.structural",
+    "count": 4741335,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "claim_missing_from_new",
+    "level": "A.structural",
+    "count": 0,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "claim_phantom_in_new",
+    "level": "A.structural",
+    "count": 4777,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "claim_dup_keys_old",
+    "level": "A.structural",
+    "count": 0,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "claim_dup_keys_new",
+    "level": "A.structural",
+    "count": 0,
+    "dollar_impact": "",
+    "note": ""
+  },
+  {
+    "check": "claim_phantom_on_invalid_bene",
+    "level": "A.structural",
+    "count": 4737,
+    "dollar_impact": "",
+    "note": "fabricated claims attached to ZZ/invalid DESYNPUF_ID"
+  },
+  {
+    "check": "claim_payment_mismatch",
+    "level": "B.field",
+    "count": 14866,
+    "dollar_impact": -119555.63,
+    "note": "net delta (new-old); abs $158,435.91; 3,282 over / 11,584 under"
+  },
+  {
+    "check": "claim_date_unparseable",
+    "level": "B.field",
+    "count": 465,
+    "dollar_impact": "",
+    "note": "impossible dates e.g. month=13/day=32"
+  },
+  {
+    "check": "claim_date_out_of_range",
+    "level": "B.field",
+    "count": 0,
+    "dollar_impact": "",
+    "note": "parsed year outside 2008-2010"
+  },
+  {
+    "check": "claim_date_thru_before_from",
+    "level": "B.field",
+    "count": 0,
+    "dollar_impact": "",
+    "note": "thru date precedes from date"
+  }
+]

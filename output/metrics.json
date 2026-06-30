@@ -1,0 +1,36 @@
+{
+  "beneficiary": {
+    "total": 343644,
+    "exact_id": 343485,
+    "id_mutated_recovered": 159,
+    "missing_from_new": 0,
+    "phantom_in_new": 0,
+    "field_mismatch_records": 502,
+    "fully_matching": 343142,
+    "accuracy_pct": 99.8539
+  },
+  "carrier": {
+    "old_total": 4741335,
+    "new_total": 4746112,
+    "matched": 4741335,
+    "missing_from_new": 0,
+    "phantom_in_new": 4777,
+    "payment_mismatch_claims": 14866,
+    "any_field_mismatch_claims": 19654,
+    "payment_net_delta": -119555.63,
+    "payment_abs_delta": 158435.91,
+    "phantom_payment_total": 2246042.05,
+    "dropped_payment_total": 0.0,
+    "payment_match_rate_pct": 99.6865
+  },
+  "cutover": {
+    "claims_paying_incorrectly": 19643,
+    "pct_claims_paying_incorrectly": 0.4139,
+    "dollars_misdirected": 2404477.96,
+    "breakdown": {
+      "mispaid_matched_claims_abs": 158435.91,
+      "phantom_claim_payments": 2246042.05,
+      "dropped_claim_payments": 0.0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+check,level,count,dollar_impact,note
+bene_exact_id,A.structural,343485,,
+bene_recovered_payload,A.structural,159,,
+bene_missing_from_new,A.structural,0,,
+bene_phantom_in_new,A.structural,0,,
+bene_field_mismatch_records,B.field,502,,"matched beneficiaries with >=1 changed field; top: bene_birth_dt_raw, medreimb_op, benres_car"
+claim_matched,A.structural,4741335,,
+claim_missing_from_new,A.structural,0,,
+claim_phantom_in_new,A.structural,4777,,
+claim_dup_keys_old,A.structural,0,,
+claim_dup_keys_new,A.structural,0,,
+claim_phantom_on_invalid_bene,A.structural,4737,,fabricated claims attached to ZZ/invalid DESYNPUF_ID
+claim_payment_mismatch,B.field,14866,-119555.63,"net delta (new-old); abs $158,435.91; 3,282 over / 11,584 under"
+claim_date_unparseable,B.field,465,,impossible dates e.g. month=13/day=32
+claim_date_out_of_range,B.field,0,,parsed year outside 2008-2010
+claim_date_thru_before_from,B.field,0,,thru date precedes from date
